@@ -1,0 +1,5 @@
+Inside Airbnb — New York City listings
+Source: https://insideairbnb.com/get-the-data/
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+The CSV contents are unchanged from the homework branches.
